@@ -1,0 +1,7 @@
+{
+  "name": "EVP-X Spirit Box Pro",
+  "description": "A paranormal investigator-style Spirit Box application using continuous radio frequency scanning and random fragment generation for belief-based interpretation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
